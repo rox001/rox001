@@ -1,180 +1,251 @@
 
 <div align="center">
 
-# Rishu Kumar
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a5f&height=220&section=header&text=Rishu%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=45&desc=Software%20Development%20%7C%20Full%20Stack%20%7C%20AI&descAlignY=68&descSize=17" width="100%" />
 
-### Computer Science Student · Full Stack Developer
+### Computer Science & Engineering · Full Stack Developer
 
-Building practical web applications, backend systems, and AI-powered solutions.
+Building practical software, thoughtful user experiences, and AI-powered applications.
 
-<a href="https://github.com/rox001">GitHub</a> ·
-<a href="https://www.linkedin.com/">LinkedIn</a> ·
-<a href="https://servicehubapp.in/">Portfolio</a>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=rox001&style=flat-square&color=blue" alt="Profile views"/>
-
-</div>
-
----
-
-## 01 / ABOUT
-
-I'm a Computer Science and Engineering student at
-**Sikkim Manipal Institute of Technology**, graduating in 2027.
-
-I enjoy building full-stack applications, working with backend
-systems, designing REST APIs, and exploring how AI can solve
-real-world problems.
-
-My development journey focuses on understanding how applications
-work end-to-end — from frontend interfaces and backend logic
-to databases, authentication, and system integration.
-
-- 🎓 B.Tech Computer Science & Engineering — SMIT, 2027
-- 💻 Focus: Full Stack Development & Software Engineering
-- 🤖 Exploring: AI integration, computer vision & intelligent systems
-- 🌱 Currently improving: DSA, backend development & system design
-- 🚀 Building: AI-based Crowd Safety System
-
----
-
-## 02 / TECH STACK
-
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-### AI & Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-
-**Areas of interest:** Software Engineering · Full Stack Development ·
-REST API Design · Database Management · AI Applications ·
-Computer Vision · Application Security
-
----
-
-## 03 / SELECTED PROJECTS
-
-### 01 — AI-BASED SMART CROWD SAFETY & THREAT DETECTION SYSTEM
-
-An intelligent surveillance and crowd safety platform designed to
-identify potential threats, manage security alerts, and track incidents.
-
-- AI-based threat detection using YOLO and OpenCV
-- Camera monitoring and threat alert management dashboard
-- Incident tracking with severity and status management
-- JWT authentication and role-based access control
-
-**Tech:** React · Node.js · Express · MongoDB · Python · YOLO · OpenCV
-
-[Repository](https://github.com/rox001)
-
----
-
-### 02 — WANDERLUST EXPRESS
-
-A full-stack accommodation and travel listing web application
-inspired by vacation rental platforms.
-
-- Property listing and management
-- User authentication and application workflows
-- Backend-driven application architecture
-- Responsive web interface
-
-**Tech:** JavaScript · Node.js · Express · MongoDB · HTML · CSS
-
-[Repository](https://github.com/rox001/WanderLust)
-
----
-
-### 03 — SERVICEHUB
-
-A digital services platform focused on providing services such as
-website development, resume creation, video editing, and design.
-
-- Service discovery and customer requests
-- Digital service delivery workflows
-- Platform development and business-oriented features
-
-**Tech:** Web Development · JavaScript · HTML · CSS
-
-[Website](https://servicehubapp.in)
-
----
-
-### 04 — OTHER PROJECTS
-
-Explore my repositories for more projects, experiments,
-coursework, and development work.
-
-[View all repositories →](https://github.com/rox001?tab=repositories)
-
----
-
-## 04 / ENGINEERING ACTIVITY
-
-I continuously work on improving my projects through feature
-development, debugging, API integration, database design,
-authentication, and code improvements.
-
-Areas I actively practice:
-
-- Backend API development
-- Authentication & authorization
-- Database schema design
-- Full-stack integration
-- Git & GitHub workflows
-- Debugging and problem-solving
-
----
-
-## 05 / GITHUB INSIGHTS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rox001&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rox001&layout=compact&theme=transparent&hide_border=true" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=rox001&theme=transparent&hide_border=true"/>
+<a href="YOUR_LINKEDIN_URL">LinkedIn</a> &nbsp; · &nbsp;
+<a href="https://github.com/rox001">GitHub</a> &nbsp; · &nbsp;
+<a href="https://servicehubapp.in">Portfolio</a>
 
 </div>
 
 ---
 
-## 06 / LET'S CONNECT
+<h2>01 / ABOUT</h2>
 
-I'm open to software development opportunities, internships,
-collaboration, and learning from other developers.
+I'm a Computer Science and Engineering student at **Sikkim Manipal Institute of Technology**, graduating in 2027.
 
-- GitHub: [@rox001](https://github.com/rox001)
-- LinkedIn: [Connect with me](https://www.linkedin.com/)
-- Portfolio: [ServiceHub](https://servicehubapp.in)
+I enjoy turning ideas into functional software — from designing user interfaces and developing REST APIs to working with databases, authentication, and AI integrations.
+
+Currently focused on strengthening my foundations in software engineering while building projects that solve practical problems.
+
+<table>
+<tr>
+<td width="50%">
+
+**CURRENT FOCUS**
+
+Full-stack development  
+Backend engineering  
+REST API development  
+Data structures & algorithms
+
+</td>
+<td width="50%">
+
+**EXPLORING**
+
+AI-powered applications  
+Computer vision  
+System design  
+Application security
+
+</td>
+</tr>
+</table>
 
 ---
 
+<h2>02 / TECHNOLOGIES</h2>
+
+**Languages**
+
+<p>
+<img src="https://img.shields.io/badge/C-18181b?style=flat-square&logo=c&logoColor=A8B9CC"/>
+<img src="https://img.shields.io/badge/C++-18181b?style=flat-square&logo=cplusplus&logoColor=00599C"/>
+<img src="https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk&logoColor=ED8B00"/>
+<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/SQL-18181b?style=flat-square&logo=mysql&logoColor=4479A1"/>
+</p>
+
+**Frontend**
+
+<p>
+<img src="https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=E34F26"/>
+<img src="https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=1572B6"/>
+<img src="https://img.shields.io/badge/Vite-18181b?style=flat-square&logo=vite&logoColor=646CFF"/>
+</p>
+
+**Backend & Data**
+
+<p>
+<img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=node.js&logoColor=339933"/>
+<img src="https://img.shields.io/badge/Express-18181b?style=flat-square&logo=express&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/MongoDB-18181b?style=flat-square&logo=mongodb&logoColor=47A248"/>
+<img src="https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=4479A1"/>
+</p>
+
+**Tools & AI**
+
+<p>
+<img src="https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/VS_Code-18181b?style=flat-square&logo=visualstudiocode&logoColor=007ACC"/>
+<img src="https://img.shields.io/badge/OpenCV-18181b?style=flat-square&logo=opencv&logoColor=5C3EE8"/>
+<img src="https://img.shields.io/badge/YOLO-18181b?style=flat-square&logoColor=ffffff"/>
+</p>
+
+---
+
+<h2>03 / SELECTED WORK</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AI CROWD SAFETY
+
+**AI-Based Smart Crowd Safety & Threat Detection System**
+
+An intelligent surveillance platform focused on identifying potential threats, monitoring cameras, and managing security incidents.
+
+- AI-based detection with YOLO & OpenCV
+- Camera monitoring dashboard
+- Alert and incident management
+- Authentication and role-based access
+
+**Stack**
+
+`React` `Node.js` `Express` `MongoDB` `Python` `YOLO` `OpenCV`
+
+<br/>
+
+<a href="YOUR_CROWD_SAFETY_REPO">View repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### WANDERLUST
+
+**Accommodation & Travel Listing Platform**
+
+A full-stack web application inspired by vacation rental marketplaces, allowing users to explore and manage property listings.
+
+- Listing management
+- User authentication
+- Full-stack application architecture
+- Responsive user interface
+
+**Stack**
+
+`JavaScript` `Node.js` `Express` `MongoDB`
+
+<br/>
+
+<a href="https://github.com/rox001/WanderLust">View repository →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### SERVICEHUB
+
+**Digital Services Platform**
+
+A platform concept for connecting customers with digital services such as website development, design, video editing, and resume creation.
+
+- Digital service offerings
+- Customer-oriented service platform
+- Business and product development
+
+**Stack**
+
+`Web Development` `JavaScript` `HTML` `CSS`
+
+<br/>
+
+<a href="https://servicehubapp.in">Visit website →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### MORE EXPLORATIONS
+
+I also work on smaller applications, experiments, coursework, and coding practice that help me explore new concepts and improve my development skills.
+
+<br/>
+
+<a href="https://github.com/rox001?tab=repositories">Explore all repositories →</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2>04 / ENGINEERING</h2>
+
+My development process revolves around understanding a problem, breaking it into manageable parts, building a solution, and improving it through testing and iteration.
+
+<table>
+<tr>
+<td>
+
+**BACKEND**
+
+API design · Authentication · Authorization · Server-side logic
+
+</td>
+<td>
+
+**APPLICATIONS**
+
+Frontend integration · Database modeling · Full-stack workflows
+
+</td>
+</tr>
+<tr>
+<td>
+
+**PROBLEM SOLVING**
+
+Debugging · DSA practice · Logical thinking
+
+</td>
+<td>
+
+**CONTINUOUS LEARNING**
+
+Exploring new tools · Improving code · Building projects
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2>05 / GITHUB ACTIVITY</h2>
+
 <div align="center">
 
-**Designed with intention · Built through curiosity · Improved through practice**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rox001&bg_color=00000000&color=64748b&line=3b82f6&point=60a5fa&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+<h2>06 / CONTACT</h2>
+
+I'm interested in software engineering opportunities, internships, collaborative projects, and connecting with developers who enjoy building useful products.
+
+<div align="center">
+
+<a href="YOUR_LINKEDIN_URL">LINKEDIN</a> &nbsp; · &nbsp;
+<a href="https://github.com/rox001">GITHUB</a> &nbsp; · &nbsp;
+<a href="https://servicehubapp.in">PORTFOLIO</a>
+
+<br/><br/>
+
+<sub>Designed with intention. Built through curiosity. Improved through practice.</sub>
 
 </div>
